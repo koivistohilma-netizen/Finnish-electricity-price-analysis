@@ -23,3 +23,9 @@ Finland's power grid has rapidly transitioned toward renewable and clean energy,
 - The "Wind Discount" Effect: On high-wind days (Wind > 30% of generation), the average spot price drops to 2.63 snt/kWh. On low-wind days (Wind < 15%), the average price nearly quadruples to 10.29 snt/kWh.
 - Negative & Cheap Price Regimes: Cheap prices (0–5 snt/kWh) represent the most common daily regime across all three years, alongside 200 negative-price days driven by high renewable output and low demand.
 - Hourly Generation Profiles: Nuclear acts as a steady baseload (~3.75M MWh cumulative across the period), while Hydro ramps up during morning and evening peak demand hours to balance wind fluctuations.
+
+## Power BI dashboards
+### Executive overview
+![Executive Overview](Electricity_project_overview.png)
+### Wind and price dynamics
+![Wind and Price Dynamics](Electricity_project_wind_and_price_dynamics.png)
