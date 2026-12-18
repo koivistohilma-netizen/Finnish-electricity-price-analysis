@@ -8,7 +8,7 @@ Finland's power grid has rapidly transitioned toward renewable and clean energy,
 3. How often do extreme price regimes (negative prices vs. >20 snt/kWh spikes) occur?
 
 ## Approach and methods
-- *AI*: Built with AI coding assistants (Gemini and Claude) for code generation; question framing, data choices, validation and analysis are my own.
+- *AI*: Built with AI coding assistants (Gemini and Claude) for code generation. Question framing, data choices, validation and analysis are my own.
 - *Python*: Automated ETL pipeline to clean raw telemetry, handle missing intervals, convert time zones, engineer domain features, and export a dimensional star schema. For data modeling, star schema separating hourly energy telemetry (fact_energy_hourly), daily spot prices (fact_spot_daily), and calendar attributes (dim_calendar).
 - *Power BI*: Two-page interactive executive report featuring KPI cards, seasonal slicers, time-series combo charts, scatter correlation plots, and hourly generation profiles.
 
